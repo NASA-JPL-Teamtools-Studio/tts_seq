@@ -27,6 +27,7 @@ dependencies = [
   "ipywidgets",
   "ipython",
   "spiceypy",
+  "tts-spice>=0.1.3,<1.0.0",
 ]
 dynamic = ["version"]
 
