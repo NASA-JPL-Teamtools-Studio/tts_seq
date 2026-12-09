@@ -21,7 +21,12 @@ dependencies = [
   "tts-data-utils>=0.7.4,<1.0.0",
   "tts-dtat>=0.2.3,<1.0.0",
   "tts-html-utils>=0.5.5,<1.0.0",
-  "tts-utilities>=0.2.2,<1.0.0"
+  "tts-utilities>=0.2.2,<1.0.0",
+  "plotly",
+  "scipy",
+  "ipywidgets",
+  "ipython",
+  "spiceypy",
 ]
 dynamic = ["version"]
 
